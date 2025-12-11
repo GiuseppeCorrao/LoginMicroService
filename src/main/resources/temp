@@ -1,0 +1,29 @@
+ // GET /users
+    @GetMapping
+    public List<User> getAllUsers() {
+        return businessLogic.getAllUsers();
+    }
+
+    // GET /users/{id}
+    @GetMapping("/{id}")
+    public User getUserById(@PathVariable Long id) {
+        return businessLogic.getUserById(id);
+    }
+
+    // POST /users
+    @PostMapping
+    public User createUser(@RequestBody User user) {
+        return businessLogic.createUser(user);
+    }
+
+    // PUT /users/{id}
+    @PutMapping("/{id}")
+    public User updateUser(@PathVariable Long id, @RequestBody User user) {
+        return businessLogic.updateUser(id, user);
+    }
+
+    // DELETE /users/{id}
+    @DeleteMapping("/{id}")
+    public void deleteUser(@PathVariable Long id) {
+        businessLogic.deleteUser(id);
+    }
