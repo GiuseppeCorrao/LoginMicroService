@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: LoginMicroService
+  datasource:
+    url: jdbc:postgresql://localhost:5432/userrepo
+    username: postgres
+    password: 1234
+  security:
+    user:
+      name: admin
+      password: 1234
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
+  autoconfigure:
+    exclude: org.springframework.boot.autoconfigure.data.redis.RedisAutoConfiguration
+  #services:
+  #  postgres:
+  #    image: postgres:15
+  #    environment:
+  #      POSTGRES_PASSWORD: password
+  #      POSTGRES_DB: nome_database
+  #    ports:
+  #      - "5432:5432"
